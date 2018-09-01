@@ -1,5 +1,5 @@
 * prog I mean math rock
-* my world view
+* my world view [Lyrics](https://github.com/jimsimonz/fivemilehill/wiki/My-World-View)
 * autograph
 * black and white plan
 * what's wrong
