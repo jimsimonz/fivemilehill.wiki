@@ -1,5 +1,5 @@
 Wear the same clothes to work every day  
-Got my logo'd shirt makes me feel OK
+Got my logo'd shirt makes me feel OK  
 My corporate tattoo to hide behind  
 Sociopathic robot production line  
 
