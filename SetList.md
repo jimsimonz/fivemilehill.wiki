@@ -18,6 +18,7 @@
     * Start drums and guitar together
 * what's wrong [Lyrics](https://github.com/jimsimonz/fivemilehill/wiki/What's-wrong%3F)
     * pauses at the end of both choruses
+    * ride in verses
 
 
 
