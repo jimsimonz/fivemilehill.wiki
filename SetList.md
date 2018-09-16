@@ -7,7 +7,7 @@
     * build for chorus 8s then 16s
     * Pause out of chorus back into rock out start of verse
 * **PVP** [Lyrics](https://github.com/jimsimonz/fivemilehill/wiki/PVP)
-    * drums and bass together at start
+    * drums at start
     * 16s ghost notes
     * TM luke beat for choruses
     * Chorus rock out at end with snare first beat
