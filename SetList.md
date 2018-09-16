@@ -25,7 +25,9 @@
     * First verse vocals only for first half
     * pauses at the end of both choruses
     * ride in verses
-
+* **prog I mean math rock**
+    * Start guitar have to tune up
+    
 
 
 **Possibles**
