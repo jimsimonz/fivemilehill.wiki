@@ -27,7 +27,8 @@
     * ride in verses
 * **prog I mean math rock**
     * Start guitar have to tune up
-    
+
+* Introspection? 
 
 
 **Possibles**
@@ -38,4 +39,4 @@
 * Post truth
 * The repeat
 * Organic
-* Introspection
+
