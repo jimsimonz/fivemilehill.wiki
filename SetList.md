@@ -17,6 +17,7 @@
     * 32s bursts at end * 4?
 * **Catch22** not sure [Lyrics](https://github.com/jimsimonz/fivemilehill/wiki/Catch-22)
     * Brushes
+    * start with guitar
     * Only pause end of first chorus
 * **autograph** [Lyrics](https://github.com/jimsimonz/fivemilehill/wiki/Autograph)
     * Start drums and guitar together
