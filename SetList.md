@@ -1,5 +1,5 @@
 * **prog I mean math rock**
-    * Start drums first with floor tom beat
+    * Start drums first with snare beat
     * Switch instrument at end whilst drumming
 * **my world view** [Lyrics](https://github.com/jimsimonz/fivemilehill/wiki/My-World-View)
     * Pause before each chorus and before start of each verse after post chorus rock out
