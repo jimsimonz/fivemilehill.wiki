@@ -14,7 +14,7 @@
 * **Disorganized crime** [Lyrics](https://github.com/jimsimonz/fivemilehill/wiki/Disorganized-Crime)
     * Drop down to ride and build for chorus
     * drums and bass start together
-    * 32s bursts at end?
+    * 32s bursts at end * 4?
 * **Catch22** not sure [Lyrics](https://github.com/jimsimonz/fivemilehill/wiki/Catch-22)
     * Brushes
     * Only pause end of first chorus
