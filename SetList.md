@@ -7,7 +7,7 @@
     * Pause out of chorus back into rock out start of verse
 * **PVP** [Lyrics](https://github.com/jimsimonz/fivemilehill/wiki/PVP)
     * drums at start
-    * 16s ghost notes
+    * Alt J clicks on offbeat
     * TM luke beat for choruses
     * Chorus rock out at end with snare first beat
 * **Disorganized crime** [Lyrics](https://github.com/jimsimonz/fivemilehill/wiki/Disorganized-Crime)
@@ -20,14 +20,11 @@
     * Only pause end of first chorus
 * **autograph** [Lyrics](https://github.com/jimsimonz/fivemilehill/wiki/Autograph)
     * Start drums and guitar together
-* **what's wrong** [Lyrics](https://github.com/jimsimonz/fivemilehill/wiki/What's-wrong%3F)
-    * First verse vocals only for first half
-    * pauses at the end of both choruses
-    * ride in verses
 * **prog I mean math rock**
     * Start guitar have to tune up
 
-* Introspection? 
+* Introspection 
+* The repeat
 
 
 **Possibles**
@@ -36,6 +33,9 @@
 * Blind optimism
 * Overgrown
 * Post truth
-* The repeat
 * Organic
+* **what's wrong** [Lyrics](https://github.com/jimsimonz/fivemilehill/wiki/What's-wrong%3F)
+    * First verse vocals only for first half
+    * pauses at the end of both choruses
+    * ride in verses
 
